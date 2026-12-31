@@ -1,0 +1,17 @@
+{
+ "name": "sslb_scrl",
+ "group": "SSL_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, probe above random-init",
+ "metric": "seg-probe val mIoU (19 classes)",
+ "value": 0.2063,
+ "chance": 0.1503,
+ "first10_loss": 0.32222,
+ "last10_loss": 0.03604,
+ "gpu_h": 0.037,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-31 13:39",
+ "notes": "SCRL (Roh et al. 2021): 4 random boxes inside the overlap of the two views, RoIAlign on each view's map, BYOL between matching boxes; pre-training 4000 steps x 32; probe 1500 steps, 5027 train / 2981 val frames; seed 777"
+}
